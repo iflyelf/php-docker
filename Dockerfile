@@ -15,7 +15,7 @@ ARG PHP_VERSION=8.6.1
 # redis    https://pecl.php.net/package/redis
 ARG REDIS_VERSION=6.3.0
 # swoole   https://pecl.php.net/package/swoole
-ARG SWOOLE_VERSION=6.3.1
+ARG SWOOLE_VERSION=6.3.2
 # mongodb  https://pecl.php.net/package/mongodb
 ARG MONGODB_VERSION=2.6.0
 
