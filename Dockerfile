@@ -13,7 +13,7 @@ ARG PHP_VERSION=8.6.1
 
 # 扩展插件版本
 # redis    https://pecl.php.net/package/redis
-ARG REDIS_VERSION=6.3.0
+ARG REDIS_VERSION=6.4.0
 # swoole   https://pecl.php.net/package/swoole
 ARG SWOOLE_VERSION=6.3.2
 # mongodb  https://pecl.php.net/package/mongodb
